@@ -3,4 +3,5 @@ this is bhanu
 i am from JNTU GV
 i studied IT
 
-take user input
+1)take user input
+2)req sent to the server 
